@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://cfp517d48i0jc"]
+
+[ext_resource type="Texture2D" uid="uid://cdyujky6alihq" path="res://Sprite-0001-export.png" id="1_xhfnw"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_6u4tv"]
+radius = 68.0
+height = 314.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6u4tv"]
+
+[node name="PlayerBody" type="CharacterBody2D" unique_id=103489784]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1767604109]
+position = Vector2(246.5, 518.5)
+scale = Vector2(0.4640625, 0.4921875)
+texture = ExtResource("1_xhfnw")
+
+[node name="Hurtbox" type="CollisionShape2D" parent="." unique_id=1183279944]
+position = Vector2(215, 516)
+shape = SubResource("CapsuleShape2D_6u4tv")
+
+[node name="Weapon" type="Area2D" parent="." unique_id=2141159996]
+
+[node name="Hitbox" type="CollisionShape2D" parent="Weapon" unique_id=1532983261]
+position = Vector2(356, 477)
+shape = SubResource("RectangleShape2D_6u4tv")
+disabled = true
